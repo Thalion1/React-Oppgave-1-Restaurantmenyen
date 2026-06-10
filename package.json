@@ -8,6 +8,7 @@
 		"build": "vite build",
 		"lint": "eslint .",
 		"preview": "vite preview",
+		"fulldeploy": "npm run predeploy && npm run deploy",
 		"predeploy": "npm run build",
 		"deploy": "gh-pages -d dist"
 	},

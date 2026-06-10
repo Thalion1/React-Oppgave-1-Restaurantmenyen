@@ -181,25 +181,22 @@
 	}
 }
 
-.cards {
-	display: flex;
-}
-
-.container {
-	flex-flow: row wrap;
+.card-container {
+	display: grid;
+	grid-template-columns: repeat(3, 32.5%);
 	gap: 10px;
-    width: 33%;
 }
 
-.space-betwen {
-    justify-content: space-between;
-    width: 100%;
+.card {
+	display: flex;
+	flex-flow: column nowrap;
+	border-width: 3px;
+	border-color: orange;
 }
 
-.row {
-	flex-flow: row;
-}
-
-.column {
-	flex-flow: column;
+.card-title {
+	display: flex;
+	flex-flow: row nowrap;
+	justify-content: space-between;
+	gap: 10px;
 }
